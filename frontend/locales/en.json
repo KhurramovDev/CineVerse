@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "movies": "Movies",
+    "series": "Series",
+    "trending": "Trending",
+    "topRated": "Top Rated",
+    "watchlist": "Watchlist",
+    "favorites": "Favorites",
+    "search": "Search",
+    "admin": "Admin Panel",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Sign Out",
+    "profile": "Profile"
+  },
+  "home": {
+    "featured": "Featured",
+    "play": "Play Trailer",
+    "info": "More Info",
+    "continueWatching": "Continue Watching",
+    "popular": "Popular Movies",
+    "popularSeries": "Popular TV Shows",
+    "newReleases": "New Releases",
+    "recommended": "Recommended For You",
+    "popularActors": "Popular Actors",
+    "latestReviews": "Latest Reviews"
+  },
+  "detail": {
+    "genres": "Genres",
+    "duration": "Duration",
+    "releaseDate": "Release Date",
+    "country": "Country",
+    "language": "Language",
+    "ageRating": "Age Rating",
+    "cast": "Cast & Crew",
+    "reviews": "User Reviews",
+    "comments": "Discussion",
+    "writeReview": "Write a Review",
+    "similar": "More Like This",
+    "rating": "Score",
+    "addToWatchlist": "Add to Watchlist",
+    "addToFavorites": "Add to Favorites",
+    "watchlistAdded": "In Watchlist",
+    "favoritesAdded": "Favorited"
+  },
+  "search": {
+    "placeholder": "Search movies, series, actors...",
+    "filters": "Filters",
+    "results": "Search Results",
+    "noResults": "No results found for",
+    "all": "All",
+    "year": "Release Year",
+    "sort": "Sort By",
+    "rating": "Minimum Rating"
+  },
+  "profile": {
+    "subProfiles": "Profiles",
+    "history": "Viewing History",
+    "settings": "Settings",
+    "manage": "Manage Profiles",
+    "kids": "Kids Account",
+    "save": "Save Settings"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "totalUsers": "Total Users",
+    "totalMovies": "Total Movies",
+    "totalSeries": "Total Series",
+    "reports": "Reports Queue",
+    "analytics": "Views Analytics",
+    "actions": "Actions",
+    "addMovie": "Add New Movie",
+    "addSeries": "Add New Series"
+  }
+}

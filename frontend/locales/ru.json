@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Главная",
+    "movies": "Фильмы",
+    "series": "Сериалы",
+    "trending": "В тренде",
+    "topRated": "Популярные",
+    "watchlist": "Буду смотреть",
+    "favorites": "Избранное",
+    "search": "Поиск",
+    "admin": "Админ панель",
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти",
+    "profile": "Профиль"
+  },
+  "home": {
+    "featured": "Рекомендуемое",
+    "play": "Смотреть трейлер",
+    "info": "Подробнее",
+    "continueWatching": "Продолжить просмотр",
+    "popular": "Популярные фильмы",
+    "popularSeries": "Популярные сериалы",
+    "newReleases": "Новые релизы",
+    "recommended": "Рекомендовано вам",
+    "popularActors": "Популярные актеры",
+    "latestReviews": "Последние рецензии"
+  },
+  "detail": {
+    "genres": "Жанры",
+    "duration": "Длительность",
+    "releaseDate": "Дата выхода",
+    "country": "Страна",
+    "language": "Язык",
+    "ageRating": "Возрастной ценз",
+    "cast": "В главных ролях",
+    "reviews": "Рецензии пользователей",
+    "comments": "Обсуждение",
+    "writeReview": "Написать рецензию",
+    "similar": "Похожие материалы",
+    "rating": "Оценка",
+    "addToWatchlist": "В список просмотра",
+    "addToFavorites": "Добавить в избранное",
+    "watchlistAdded": "В списке просмотра",
+    "favoritesAdded": "В избранном"
+  },
+  "search": {
+    "placeholder": "Искать фильмы, сериалы, актеров...",
+    "filters": "Фильтры",
+    "results": "Результаты поиска",
+    "noResults": "Ничего не найдено для",
+    "all": "Все",
+    "year": "Год выпуска",
+    "sort": "Сортировка",
+    "rating": "Минимальный рейтинг"
+  },
+  "profile": {
+    "subProfiles": "Профили",
+    "history": "История просмотров",
+    "settings": "Настройки",
+    "manage": "Управление профилями",
+    "kids": "Детский аккаунт",
+    "save": "Сохранить настройки"
+  },
+  "admin": {
+    "dashboard": "Панель управления",
+    "totalUsers": "Всего пользователей",
+    "totalMovies": "Всего фильмов",
+    "totalSeries": "Всего сериалов",
+    "reports": "Жалобы",
+    "analytics": "Аналитика просмотров",
+    "actions": "Действия",
+    "addMovie": "Добавить фильм",
+    "addSeries": "Добавить сериал"
+  }
+}

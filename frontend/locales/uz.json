@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "movies": "Filmlar",
+    "series": "Seriallar",
+    "trending": "Trenddagilar",
+    "topRated": "Eng yuqori reytingli",
+    "watchlist": "Kuzatish roʻyxati",
+    "favorites": "Sevimlilar",
+    "search": "Qidiruv",
+    "admin": "Admin panel",
+    "login": "Kirish",
+    "register": "Roʻyxatdan oʻtish",
+    "logout": "Chiqish",
+    "profile": "Profil"
+  },
+  "home": {
+    "featured": "Tavsiya etiladi",
+    "play": "Treylerni koʻrish",
+    "info": "Batafsil ma'lumot",
+    "continueWatching": "Koʻrishni davom ettiring",
+    "popular": "Ommabop filmlar",
+    "popularSeries": "Ommabop seriallar",
+    "newReleases": "Yangi relizlar",
+    "recommended": "Siz uchun tavsiyalar",
+    "popularActors": "Ommabop aktyorlar",
+    "latestReviews": "Soʻnggi taqrizlar"
+  },
+  "detail": {
+    "genres": "Janrlar",
+    "duration": "Davomiyligi",
+    "releaseDate": "Chiqish sanasi",
+    "country": "Mamlakat",
+    "language": "Til",
+    "ageRating": "Yosh chegarasi",
+    "cast": "Aktyorlar va ijodkorlar",
+    "reviews": "Foydalanuvchilar taqrizlari",
+    "comments": "Muhokama",
+    "writeReview": "Taqriz yozish",
+    "similar": "Oʻxshash kontentlar",
+    "rating": "Baholash",
+    "addToWatchlist": "Kuzatishga qoʻshish",
+    "addToFavorites": "Sevimli qilish",
+    "watchlistAdded": "Kuzatish roʻyxatida",
+    "favoritesAdded": "Sevimlilarda"
+  },
+  "search": {
+    "placeholder": "Film, serial, aktyorlarni qidirish...",
+    "filters": "Filtrlar",
+    "results": "Qidiruv natijalari",
+    "noResults": "Hech narsa topilmadi",
+    "all": "Barchasi",
+    "year": "Chiqish yili",
+    "sort": "Saralash",
+    "rating": "Minimal reyting"
+  },
+  "profile": {
+    "subProfiles": "Profillar",
+    "history": "Koʻrishlar tarixi",
+    "settings": "Sozlamalar",
+    "manage": "Profillarni boshqarish",
+    "kids": "Bolalar akkaunti",
+    "save": "Sozlamalarni saqlash"
+  },
+  "admin": {
+    "dashboard": "Boshqaruv paneli",
+    "totalUsers": "Jami foydalanuvchilar",
+    "totalMovies": "Jami filmlar",
+    "totalSeries": "Jami seriallar",
+    "reports": "Shikoyatlar navbati",
+    "analytics": "Koʻrishlar tahlili",
+    "actions": "Amallar",
+    "addMovie": "Yangi film qoʻshish",
+    "addSeries": "Yangi serial qoʻshish"
+  }
+}
